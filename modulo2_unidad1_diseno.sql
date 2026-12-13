@@ -6,8 +6,8 @@ CREATE TABLE Clientes(
    -- Se usa TEXT para bloques de texto largos como el perfil del cliente.
   perfil_bio_cliente TEXT,
    -- Se usa DATE que es ideal para fechas.
-  Fecha_Registro_cliente DATE
-)
+  fecha_registro_cliente DATE
+);
 
 CREATE TABLE Productos(
   -- Identificador único: INT con IDENTITY genera números enteros correlativos de forma automática y rápida para búsquedas e índices.
@@ -18,4 +18,4 @@ CREATE TABLE Productos(
   precio_producto decimal(10, 2) NOT NULL,
   -- Se usa BIT parahorro de espacio y naturaleza binaria: BIT ocupa apenas 1 bit (agrupado en bytes) y restringe el estado a 1 (activo) o 0 (inactivo).
   esta_activo BIT NOT NULL DEFAULT 1
-  )
+  );
