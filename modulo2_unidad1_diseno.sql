@@ -1,13 +1,21 @@
 CREATE TABLE Clientes(
-  IDCliente int NOT NULL IDENTITY (1, 1) PRIMARY KEY,
-  NombreCliente VARCHAR(100) NOT NULL,
-  Perfil_bio TEXT,
-  Fecha_Registro DATE,
+  -- Identificador único: INT con IDENTITY genera números enteros correlativos de forma automática y rápida para búsquedas e índices.
+  id_cliente int NOT NULL IDENTITY (1, 1) PRIMARY KEY,
+  -- Se usa VARCHAR para dar límitación a un texto variable con (n) cantidades maximas.
+  nombre_cliente VARCHAR(100) NOT NULL,
+   -- Se usa TEXT para bloques de texto largos como el perfil del cliente.
+  perfil_bio_cliente TEXT,
+   -- Se usa DATE que es ideal para fechas.
+  Fecha_Registro_cliente DATE
 )
 
 CREATE TABLE Productos(
-  IDProducto int NOT NULL IDENTITY (1, 1) PRIMARY KEY,
+  -- Identificador único: INT con IDENTITY genera números enteros correlativos de forma automática y rápida para búsquedas e índices.
+  id_producto int NOT NULL IDENTITY (1, 1) PRIMARY KEY,
+  -- Se usa VARCHAR para dar límitación a un texto variable con (n) cantidades maximas.
   descripcion_producto VARCHAR(255) NOT NULL,
+  -- Se usa DECIMAL para indicar precios con cierta cantidad de decimales.
   precio_producto decimal(10, 2) NOT NULL,
-  esta_activo CHAR(1),
+  -- Se usa BIT parahorro de espacio y naturaleza binaria: BIT ocupa apenas 1 bit (agrupado en bytes) y restringe el estado a 1 (activo) o 0 (inactivo).
+  esta_activo BIT NOT NULL DEFAULT 1
   )
