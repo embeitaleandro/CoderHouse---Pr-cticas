@@ -1,0 +1,31 @@
+-- ══════════════════════════════════════════
+-- BodegaTech — Script de Inventario
+-- Autor: Leandro Embeita
+-- Fecha: 13/12/2026
+
+
+-- ══════════════════════════════════════════
+-- ── SECCIÓN DDL ──────────────────────────
+
+DROP TABLE IF EXISTS inventario;
+
+CREATE TABLE inventario(
+-- Identificador único: INT con IDENTITY genera números enteros correlativos de forma automática y rápida para búsquedas e índices.
+id_producto int NOT NULL IDENTITY (1, 1) PRIMARY KEY,
+-- Se usa VARCHAR para dar límitación a un texto variable con (n) cantidades maximas.
+nombre_producto VARCHAR(100) NOT NULL,
+-- Al igual que en nombre_producto se usa VARCHAR para dar límitación a un texto variable con (n) cantidades maximas.
+categoria VARCHAR(50) NOT NULL,
+-- Se usa DATE que es ideal para fechas.
+  fecha_registro_cliente DATE
+);
+
+-- ── SECCIÓN DML ──────────────────────────
+
+-- INSERT INTO
+
+-- UPDATE ventas del día
+
+-- UPDATE producto descontinuado
+
+-- SELECT validaciones
