@@ -20,7 +20,7 @@ precio_unitario DECIMAL (10, 2),
 stock_actual int NOT NULL,
 stock_minimo int NOT NULL,
 fecha_ingreso DATE,
-activo TINYINT(1)
+activo TINYINT
 );
 
 -- ── SECCIÓN DML ──────────────────────────
